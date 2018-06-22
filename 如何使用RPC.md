@@ -29,9 +29,22 @@ npm run init
 npm run rpc
 ```
 
+
 ## 二、调试 & 开发
 
-1、生成地址：
+1、切换到测试网
+
+```
+npm run totest
+```
+
+2、切换到主网
+
+```
+npm run totest
+```
+
+3、生成地址：
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"getnewaddress", "params":{} }' http://127.0.0.1:6332
 ```
@@ -40,7 +53,7 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"getnewaddress", "params":{} }' 
 {"jsonrpc":"2.0","result":"QZEM3UWTG5MPKYZYRMUZLNLX5AL437O3","id":1}
 ```
 
-2、转账:sendtoaddress
+4、转账:sendtoaddress
 ```
 curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3", 1000] }' http://127.0.0.1:6332
 ```
