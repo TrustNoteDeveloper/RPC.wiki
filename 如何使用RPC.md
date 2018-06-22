@@ -1,33 +1,37 @@
-一、安装 & 启动
+# 如何使用RPC ？
 
 1、克隆源码
 
 ```
 git clone https://github.com/TrustNoteDevelopers/RPC.git
 ```
-2、安装
+2、进入RPC目录
 ```
-npm install
+cd RPC
 ```
-3、初始化
+3、安装cnpm
 ```
-npm run sync
+npm install cnpm -g
+```
+4、使用cnpm安装
+```
+cnpm install
 ```
 
-一路回车即可
-4、启动RPC
-
+5、初始化
+```
+npm run init
+```
+6、运行
 ```
 npm run rpc
 ```
 
-二、如何调用接口
+祝你好运!
 
-1、创建地址
-2、转账
-3、查询
+我们的例子在 https://github.com/TrustNoteDevelopers/examples ，欢迎下载使用。
 
-三、例子
+开发者如何交流？
 
-1、空投小助手
-2、打飞机小游戏
+就在知识星球：https://t.zsxq.com/Yf2rN3b 
+
