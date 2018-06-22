@@ -1,5 +1,7 @@
 # 如何使用RPC ？
 
+## 一、安装 && 运行
+
 1、克隆源码
 
 ```
@@ -25,6 +27,26 @@ npm run init
 6、运行
 ```
 npm run rpc
+```
+
+## 二、调试 & 开发
+
+1、生成地址：
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"getnewaddress", "params":{} }' http://127.0.0.1:6332
+```
+得到地址：
+```
+{"jsonrpc":"2.0","result":"QZEM3UWTG5MPKYZYRMUZLNLX5AL437O3","id":1}
+```
+
+2、转账:sendtoaddress
+```
+curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BVVJ2K7ENPZZ3VYZFWQWK7ISPCATFIW3", 1000] }' http://127.0.0.1:6332
+```
+得到如下信息：
+```
+{"jsonrpc":"2.0","result":"vuudtbL5ASwr0LJZ9tuV4S0j/lIsotJCKifphvGATmU=","id":1}
 ```
 
 祝你好运!
