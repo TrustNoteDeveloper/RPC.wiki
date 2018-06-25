@@ -24,11 +24,19 @@ cnpm install
 ```
 npm run init
 ```
-6、运行
+6、调试运行
 ```
 npm run rpc
 ```
+7、服务器运行
 
+```
+sudo npm install -g supervisor
+```
+
+```
+supervisor rpc_server.js
+```
 
 ## 二、调试 & 开发
 
