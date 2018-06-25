@@ -31,11 +31,11 @@ npm run rpc
 7、服务器运行
 
 ```
-sudo npm install -g supervisor
+sudo npm install -g pm2
 ```
 
 ```
-supervisor rpc_server.js
+pm2 start rpc_server.js
 ```
 
 ## 二、调试 & 开发
