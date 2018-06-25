@@ -78,3 +78,12 @@ curl --data '{"jsonrpc":"2.0", "id":1, "method":"sendtoaddress", "params":["BVVJ
 
 就在知识星球：https://t.zsxq.com/Yf2rN3b 
 
+备注：
+
+有些ubuntu没有node，需要如下安装：
+
+```
+sudo apt install npm
+sudo npm install -g n
+sudo n latest
+```
